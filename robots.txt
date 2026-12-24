@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://sigmabodypartsusa.github.io/sitemap.xml
